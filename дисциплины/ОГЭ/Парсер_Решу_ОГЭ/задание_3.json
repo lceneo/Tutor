@@ -1,0 +1,621 @@
+{
+  "number": 3,
+  "issue": "3",
+  "type": "short",
+  "title": "Значение логического выражения",
+  "amount": 49,
+  "subtopics": [
+    {
+      "id": 37,
+      "title": "Поиск наибольшего значения переменной",
+      "amount": 17,
+      "problem_count": 17,
+      "problems": [
+        {
+          "id": 10638,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10638",
+          "condition": {
+            "text": "Напишите наибольшее целое число x, для которого истинно высказывание:\nНЕ (X <= 15) И (X  < 20).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10638: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10638\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> <= 15)<b> И</b> (<i>X</i>  < 20).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X > 15) И (X < 20).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 19.\nОтвет: 19.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if not(x <= 15) and (x < 20):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10638: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10638\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> > 15)<b> И</b> (<i>X</i> < 20).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 19.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 19.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1): <p>    if not(x <= 15) and (x < 20):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10640,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10640",
+          "condition": {
+            "text": "Напишите наибольшее целое число x, для которого истинно высказывание:\nНЕ (X <= 10) И НЕ (X  > 16).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10640: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10640\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> <= 10)<b> И</b> <b>НЕ</b> (<i>X</i>  > 16).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X > 10) И (X <= 16).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 16.\nОтвет: 16.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if not(x <= 10) and not(x > 16):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10640: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10640\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> > 10)<b> И</b> (<i>X</i> <= 16).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 16.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 16.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if not(x <= 10) and not(x > 16):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10643,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10643",
+          "condition": {
+            "text": "Напишите наибольшее целое число x, для которого истинно высказывание:\nНЕ (X четное) И НЕ (X  >= 7).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10643: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10643\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> чет­ное)<b> И</b> <b>НЕ</b> (<i>X</i>  >= 7).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X нечетное) И (X < 7).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 5.\nОтвет: 5.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if not(x % 2 == 0) and not(x >= 7):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10643: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10643\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> не­чет­ное)<b> И</b> (<i>X</i> < 7).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 5.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 5.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if not(x % 2 == 0) and not(x >= 7): <p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10645,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10645",
+          "condition": {
+            "text": "Напишите наибольшее целое число x, для которого истинно высказывание:\nНЕ (X нечетное) И НЕ (X  >= 10).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10645: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10645\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> не­чет­ное)<b> И</b> <b>НЕ</b> (<i>X</i>  >= 10).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X четное) И (X < 10).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 8.\nОтвет: 8.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if not(x % 2 != 0) and not(x >= 10):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10645: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10645\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> чет­ное)<b> И</b> (<i>X</i> < 10).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 8.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 8.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(100, 0, -1):<p>    if not(x % 2 != 0) and not(x >= 10):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10868,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10868",
+          "condition": {
+            "text": "Напишите наибольшее целое число x, для которого истинно высказывание:\n(X   >= 6) И НЕ (X  > 12).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10868: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10868\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i>   >= 6)<b> И</b> <b>НЕ</b> (<i>X</i>  > 12).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» ложно тогда, когда ложно одно из высказываний. Запишем выражение в виде\n(X >= 6) И (X <= 12).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 12.\nОтвет: 12.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if (x >= 6) and not(x > 12):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10868: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10868\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ложно тогда, когда ложно одно из вы­ска­зы­ва­ний. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> >= 6)<b> И</b> (<i>X</i> <= 12).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 12.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 12.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if (x >= 6) and not(x > 12): <p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10873,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10873",
+          "condition": {
+            "text": "Напишите наибольшее целое число x, для которого истинно высказывание:\nНЕ (X < 4) И НЕ (X  >= 9).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10873: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10873\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> < 4)<b> И</b> <b>НЕ</b> (<i>X</i>  >= 9).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X >= 4) И (X < 9).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 8.\nОтвет: 8.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if not(x < 4) and not (x >= 9):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10873: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10873\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> >= 4)<b> И</b> (<i>X</i> < 9).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 8.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 8.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if not(x < 4) and not (x >= 9):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10876,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10876",
+          "condition": {
+            "text": "Напишите наибольшее целое число x, для которого истинно высказывание:\nНЕ (X <= 11) И НЕ (X  >= 17) И (X нечетное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10876: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10876\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> <= 11)<b> И</b> <b>НЕ</b> (<i>X</i>  >= 17)<b> И</b> (<i>X</i> не­чет­ное).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X > 11) И (X < 17) И (X нечетное).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 15.  А наименьшее число, для которого высказывание будет истинным  — 13.\nОтвет: 15.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if not(x <= 11) and not (x >= 17) and x % 2 != 0:\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10876: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10876\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> > 11)<b> И</b> (<i>X</i> < 17)<b> И</b> (<i>X</i> не­чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 15.  А наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 13.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 15.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if not(x <= 11) and not (x >= 17) and x % 2 != 0:<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 12852,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=12852",
+          "condition": {
+            "text": "Напишите наибольшее целое число x, для которого истинно высказывание\n(x < 17) И НЕ (x > 44).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 12852: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=12852\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p class=\"left_margin\">(<i>x</i> < 17) <b>И НЕ</b> (<i>x</i> > 44).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (x < 17) И (x ≤ 44).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 16.\nОтвет: 16.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if x < 17 and not (x > 44):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 12852: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=12852\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> < 17)<b> И</b> (<i>x</i> &le; 44).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 16.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 16.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if x < 17 and not (x > 44):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 16011,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=16011",
+          "condition": {
+            "text": "Напишите наибольшее натуральное число x, для которого ИСТИННО высказывание\n(x < 7) И НЕ (x < 6).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 16011: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=16011\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее на­ту­раль­ное число <i>x</i>, для ко­то­ро­го ИС­ТИН­НО вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p class=\"left_margin\">(<i>x</i> < 7) <b>И НЕ</b> (<i>x</i> < 6).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» ложно тогда, когда ложно одно из высказываний. Запишем выражение в виде\n (x < 7) И (x >= 6).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 6.\nОтвет: 6.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if x < 7 and not(x < 6):\n        print(x)\n        break\nПримечание.\nЗаметим, что логическое «НЕ» меняет знак сравнения на противоположный. Например логическое высказывание\nНЕ (а < b)\n соответствует высказыванию\nа >= b.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 16011: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=16011\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ложно тогда, когда ложно одно из вы­ска­зы­ва­ний. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> < 7)<b> И</b> (<i>x</i> >= 6).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 6.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 6.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if x < 7 and not(x < 6):<p>        print(x)<p>        break<p></div><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">За­ме­тим, что ло­ги­че­ское «<b>НЕ</b>» ме­ня­ет знак срав­не­ния на про­ти­во­по­лож­ный. На­при­мер ло­ги­че­ское вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>а</i> < <i>b</i>)<p class=\"left_margin\"></center> со­от­вет­ству­ет вы­ска­зы­ва­нию <p class=\"left_margin\"><center><p><i>а</i> >= <i>b</i>.<p class=\"left_margin\"></center><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 18171,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=18171",
+          "condition": {
+            "text": "Напишите наибольшее целое число, для которого истинно высказывание:\nНЕ(Число > 10 000) И (Число нечетное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18171: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18171\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее целое число, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b>(Число > 10&thinsp;000)<b> И</b> (Число не­чет­ное).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n (Число ≤ 10 000) И (Число нечетное).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 9 999.\nОтвет: 9 999.\nПриведем другое решение на языке Python.\nfor x in range(10000, 0, -1):\n    if not(x > 10000) and x % 2 != 0:\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18171: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18171\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (Число &le; 10&thinsp;000)<b> И</b> (Число не­чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 9&thinsp;999.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 9&thinsp;999.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(10000, 0, -1):<p>    if not(x > 10000) and x % 2 != 0:<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 18227,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=18227",
+          "condition": {
+            "text": "Напишите  наибольшее двузначное число, для которого истинно высказывание:\n(первая цифра нечетная) И НЕ (число делится на 3).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18227: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18227\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те  наи­боль­шее дву­знач­ное число, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p class=\"left_margin\">(пер­вая цифра не­чет­ная) <b>И НЕ</b> (число де­лит­ся на 3).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n(первая цифра нечетная) И (число не делится на 3).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 98.\nОтвет: 98.\nПримечание.\nЗаметим, что нечетной должна быть первая цифра числа. Само число может быть как четным, так и нечетным.\nПриведем другое решение на языке Python.\nfor x in range(99, 9, -1):\n    if ((x // 10) % 2 != 0) and not(x % 3 == 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18227: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18227\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(пер­вая цифра не­чет­ная)<b> И</b> (число не де­лит­ся на 3).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 98.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 98.<p>&nbsp;</p><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">За­ме­тим, что не­чет­ной долж­на быть пер­вая цифра числа. Само число может быть как чет­ным, так и не­чет­ным.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(99, 9, -1): <p>    if ((x // 10) % 2 != 0) and not(x % 3 == 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 37214,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=37214",
+          "condition": {
+            "text": "Определите наибольшее натуральное число x, для которого истинно логическое высказывание\nНЕ ((x ≥ 23) ИЛИ (x < 18)).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37214: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37214\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Опре­де­ли­те наи­боль­шее на­ту­раль­ное число <i>x</i>, для ко­то­ро­го ис­тин­но ло­ги­че­ское вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p><b>НЕ </b>((<i>x</i> &geq; 23) <b>ИЛИ</b> (<i>x</i> < 18)).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (x < 23) И (x ≥ 18).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 22.\nОтвет: 22.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37214: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37214\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> < 23)<b> И</b> (<i>x</i> &geq; 18).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 22.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 22.<!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43350,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43350",
+          "condition": {
+            "text": "Напишите наибольшее трехзначное число x, для которого истинно высказывание:\nНЕ (первая цифра нечетная) И НЕ (x делится на 3).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43350: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43350\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее трех­знач­ное число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p><b>НЕ</b> (пер­вая цифра не­чет­ная) <b>И НЕ</b> (<i>x</i> де­лит­ся на 3).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n(первая цифра четная)  И (число не делится на 3).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 899.\nОтвет: 899.\nПримечание.\nЗаметим, что четной должна быть первая цифра числа. Само число может быть как четным, так и нечетным.\nПриведем другое решение на языке Python.\nfor x in range(999, 99, -1):\n    if not((x // 100) % 2 != 0) and not(x % 3 == 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43350: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43350\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(пер­вая цифра чет­ная) <b> И</b> (число не де­лит­ся на 3).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 899.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 899.<p>&nbsp;</p><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">За­ме­тим, что чет­ной долж­на быть пер­вая цифра числа. Само число может быть как чет­ным, так и не­чет­ным.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(999, 99, -1): <p>    if not((x // 100) % 2 != 0) and not(x % 3 == 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43457,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43457",
+          "condition": {
+            "text": "Напишите наибольшее трехзначное число х, для которого истинно высказывание:\nНЕ (Первая цифра четная) И (х делится на 3).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43457: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43457\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее трех­знач­ное число <i>х</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p><b>НЕ</b> (Пер­вая цифра чет­ная) <b>И</b> (<i>х</i> де­лит­ся на 3).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n(первая цифра нечетная) И (число делится на 3).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 999.\nОтвет: 999.\nПримечание.\nЗаметим, что нечетной должна быть первая цифра числа. Само число может быть как четным, так и нечетным.\nПриведем другое решение на языке Python.\nfor x in range(999, 99, -1):\n    if ((x // 100) % 2 != 0) and (x % 3 == 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43457: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43457\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(пер­вая цифра не­чет­ная)<b> И</b> (число де­лит­ся на 3).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 999.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 999.<p>&nbsp;</p><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">За­ме­тим, что не­чет­ной долж­на быть пер­вая цифра числа. Само число может быть как чет­ным, так и не­чет­ным.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(999, 99, -1): <p>    if ((x // 100) % 2 != 0) and (x % 3 == 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43684,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43684",
+          "condition": {
+            "text": "Напишите наибольшее натуральное число x, для которого ИСТИННО высказывание\nНЕ (x < 5) И (x < 6).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43684: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43684\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее на­ту­раль­ное число <i>x</i>, для ко­то­ро­го ИС­ТИН­НО вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>x</i> < 5) <b>И</b> (<i>x</i> < 6).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» ложно тогда, когда ложно одно из высказываний. Запишем выражение в виде\n (x >= 5) И (x < 6).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 5.\nОтвет: 5.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if not(x < 5) and x < 6:\n        print(x)\n        break\nПримечание.\nЗаметим, что логическое «НЕ» меняет знак сравнения на противоположный. Например логическое высказывание\nНЕ (а < b)\n соответствует высказыванию\nа >= b.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43684: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43684\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ложно тогда, когда ложно одно из вы­ска­зы­ва­ний. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> >= 5)<b> И</b> (<i>x</i> < 6).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 5.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 5.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if not(x < 5) and x < 6:<p>        print(x)<p>        break<p></div><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">За­ме­тим, что ло­ги­че­ское «<b>НЕ</b>» ме­ня­ет знак срав­не­ния на про­ти­во­по­лож­ный. На­при­мер ло­ги­че­ское вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>а</i> < <i>b</i>)<p class=\"left_margin\"></center> со­от­вет­ству­ет вы­ска­зы­ва­нию <p class=\"left_margin\"><center><p><i>а</i> >= <i>b</i>.<p class=\"left_margin\"></center><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43704,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43704",
+          "condition": {
+            "text": "Напишите наибольшее натуральное число x, для которого ЛОЖНО высказывание:\nНЕ (x < 6) ИЛИ ((x < 5) И (x ≥ 4)).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43704: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43704\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее на­ту­раль­ное число x, для ко­то­ро­го ЛОЖНО вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\"><b>НЕ</b> (x < 6) <b>ИЛИ</b> ((x < 5) <b>И</b> (x ≥ 4)).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «ИЛИ» ложно только тогда, когда ложны оба высказывания. Запишем выражение в виде\n(x ≥ 6) ИЛИ x = 4.\nЗначит, наибольшее число, для которого высказывание будет ложным  — 5.\nОтвет: 5.\nПриведем другое решение на языке Python.\nfor x in range(100, 0, -1):\n    if not(not(x < 6) or ((x < 5) and (x >= 4))):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43704: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43704\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «ИЛИ» ложно толь­ко тогда, когда ложны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(x ≥ 6) <b>ИЛИ</b> <i>x</i> = 4.<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет лож­ным&#8239;&#8239;— 5.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 5.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(100, 0, -1):<p>    if not(not(x < 6) or ((x < 5) and (x >= 4))):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43705,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43705",
+          "condition": {
+            "text": "Напишите наибольшее двузначное число, меньшее 55, для которого ИСТИННО высказывание:\n(Число < 75) И НЕ (Число четное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43705: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43705\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее дву­знач­ное число, мень­шее 55, для ко­то­ро­го ИС­ТИН­НО вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(Число < 75) <b>И НЕ</b> (Число чет­ное).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n(Число < 75) И (Число нечетное).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 53.\nОтвет: 53.\nПриведем другое решение на языке Python.\nfor x in range(54, 0, -1):\n    if (x < 75) and not(x % 2 == 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43705: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43705\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(Число < 75) <b>И</b> (Число не­чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным  — 53.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 53.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(54, 0, -1):<p>    if (x < 75) and not(x % 2 == 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Поиск наименьшего значения переменной",
+      "amount": 17,
+      "problem_count": 17,
+      "problems": [
+        {
+          "id": 10632,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10632",
+          "condition": {
+            "text": "Напишите наименьшее целое число x, для которого истинно высказывание:\nНЕ (X < 2) И (X < 5).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10632: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10632\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> < 2)<b> И</b> (<i>X</i> < 5).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (X >= 2) И (X < 5).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 2.\nОтвет: 2.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not(x < 2) and (x < 5):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10632: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10632\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>X</i> >= 2)<b> И</b> (<i>X</i> < 5).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 2.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 2.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(1, 100):<p>    if not(x < 2) and (x < 5):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10633,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10633",
+          "condition": {
+            "text": "Напишите наименьшее целое число x, для которого истинно высказывание:\nНЕ (X < 2) И (X  четное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10633: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10633\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> < 2)<b> И</b> (<i>X</i>  чет­ное).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (X >= 2) И (X четное).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 2.\nОтвет: 2.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not(x < 2) and (x % 2 == 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10633: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10633\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>X</i> >= 2)<b> И</b> (<i>X</i> чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 2.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 2. <p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(1, 100):<p>    if not(x < 2) and (x % 2 == 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10635,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10635",
+          "condition": {
+            "text": "Напишите наименьшее целое число x, для которого истинно высказывание:\nНЕ (X < 6) И (X  нечетное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10635: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10635\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> < 6)<b> И</b> (<i>X</i>  не­чет­ное).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (X >= 6) И (X нечетное).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 7.\nОтвет: 7.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not(x < 6) and (x % 2 != 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10635: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10635\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>X</i> >= 6)<b> И</b> (<i>X</i> не­чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 7.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 7.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if not(x < 6) and (x % 2 != 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10637,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10637",
+          "condition": {
+            "text": "Напишите наименьшее целое число x, для которого истинно высказывание:\nНЕ (X <= 7) И (X  < 20).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10637: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10637\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> <= 7)<b> И</b> (<i>X</i>  < 20).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (X > 7) И (X < 20).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 8.\nОтвет: 8.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not(x <= 7) and (x < 20):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10637: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10637\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>X</i> > 7)<b> И</b> (<i>X</i> < 20).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 8.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 8.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(1, 100): <p>    if not(x <= 7) and (x < 20):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10870,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10870",
+          "condition": {
+            "text": "Напишите наименьшее целое число x, для которого истинно высказывание:\n(X   > 2) И НЕ (X  > 13).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10870: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10870\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i>   > 2)<b> И</b> <b>НЕ</b> (<i>X</i>  > 13).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X > 2) И (X <= 13).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 3.\nОтвет: 3.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if (x > 2) and not(x > 13):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10870: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10870\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> > 2)<b> И</b> (<i>X</i> <= 13).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 3.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 3.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if (x > 2) and not(x > 13):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10871,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10871",
+          "condition": {
+            "text": "Напишите наименьшее целое число x, для которого истинно высказывание:\nНЕ (X < 2) И НЕ (X  > 10).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10871: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10871\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> < 2)<b> И</b> <b>НЕ</b> (<i>X</i>  > 10).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X >= 2) И (X <= 10).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 2.\nОтвет: 2.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not(x < 2) and not(x > 10):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10871: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10871\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> >= 2)<b> И</b> (<i>X</i> <= 10).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 2.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 2.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if not(x < 2) and not(x > 10):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 10877,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=10877",
+          "condition": {
+            "text": "Напишите наименьшее целое число x, для которого истинно высказывание:\nНЕ (X <= 8) И НЕ (X  >= 15) И (X четное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10877: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10877\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее целое число <i>x</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> <= 8)<b> И</b> <b>НЕ</b> (<i>X</i>  >= 15)<b> И</b> (<i>X</i> чет­ное).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n(X > 8) И (X < 15) И (X четное).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 10.\nОтвет: 10.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not(x <= 8) and not (x >= 15) and x % 2 == 0:\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 10877: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=10877\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> > 8)<b> И</b> (<i>X</i> < 15)<b> И</b> (<i>X</i> чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 10.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 10.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(1, 100):<p>    if not(x <= 8) and not (x >= 15) and x % 2 == 0:<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 18033,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=18033",
+          "condition": {
+            "text": "Напишите наименьшее натуральное трехзначное число, для которого ИСТИННО высказывание:\nНЕ (Число нечетное) И  (Число кратно 3).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18033: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18033\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее на­ту­раль­ное трех­знач­ное число, для ко­то­ро­го ИС­ТИН­НО вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (Число не­чет­ное) <b>И </b> (Число крат­но 3).<p class=\"left_margin\"></center><p><!--restored from changelog 01.05.2020 01:58-->\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n (Число четное) И (Число кратно 3).\nЗначит, наименьшее трехзначное число, для которого высказывание будет истинным  — 102.\nОтвет: 102.\nПриведем другое решение на языке Python.\nfor x in range(1, 1000):\n    if not(x % 2 != 0) and x % 3 == 0 and x > 99:\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18033: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18033\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (Число чет­ное)<b> И</b> (Число крат­но 3).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее трех­знач­ное число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 102.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 102.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(1, 1000):<p>    if not(x % 2 != 0) and x % 3 == 0 and x > 99:<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 18186,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=18186",
+          "condition": {
+            "text": "Напишите наименьшее целое число, для которого истинно высказывание:\nНЕ(Число < 100) И НЕ (Число нечетное)?",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18186: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18186\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее целое число, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b>(Число < 100)<b> И НЕ</b> (Число не­чет­ное)?<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n (Число ≥ 100) И (Число четное).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 100.\nОтвет: 100.\nПриведем другое решение на языке Python.\nfor x in range(1, 1000):\n    if not(x < 100) and not(x % 2 != 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18186: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18186\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (Число &ge; 100)<b> И</b> (Число чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 100.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 100.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(1, 1000):<p>    if not(x < 100) and not(x % 2 != 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 18212,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=18212",
+          "condition": {
+            "text": "Напишите наименьшее натуральное двузначное число, для которого истинно высказывание:\nНЕ (первая цифра нечетная) И (число делится на 3).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18212: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18212\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее на­ту­раль­ное дву­знач­ное число, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p><b>НЕ</b> (пер­вая цифра не­чет­ная) <b>И</b> (число де­лит­ся на 3).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n(первая цифра четная) И (число делится на 3).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 21.\nПримечание.\nЧетной должна быть первая цифра числа. Само число может быть как четным, так и нечетным. Несмотря на то, что число 21 нечетное, оно подходит, так как требуется, чтобы четной была первая цифра.\nОтвет: 21.\nПриведем другое решение на языке Python.\nfor x in range(10, 100):\n    if not(x // 10 % 2 != 0) and x % 3 == 0:\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18212: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18212\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(пер­вая цифра чет­ная)<b> И</b> (число де­лит­ся на 3).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 21.<p>&nbsp;</p><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">Чет­ной долж­на быть пер­вая цифра числа. Само число может быть как чет­ным, так и не­чет­ным. Не­смот­ря на то, что число 21 не­чет­ное, оно под­хо­дит, так как тре­бу­ет­ся, чтобы чет­ной была пер­вая цифра.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 21.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b> <p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(10, 100):<p>    if not(x // 10 % 2 != 0) and x % 3 == 0:<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 18424,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=18424",
+          "condition": {
+            "text": "Напишите наименьшее число X, для которого истинно высказывание:\n(X  > 16) И НЕ (X нечетное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18424: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18424\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее число <i>X</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние: <p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X </i> > 16) <b>И НЕ</b> (<i>X</i> не­чет­ное). <p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно только тогда, когда истинны оба высказывания. Запишем выражение в виде\n(X > 16) И (X четное).\nЗначит, наименьшее число, для которого высказывание будет истинным  — 18.\nОтвет: 18.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if (x > 16) and not(x % 2 != 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18424: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18424\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но толь­ко тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> > 16)<b> И </b>(<i>X</i> чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 18.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 18.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if (x > 16) and not(x % 2 != 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 37256,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=37256",
+          "condition": {
+            "text": "Определите наименьшее натуральное число x, для которого истинно логическое выражение:\nНЕ ((x ≥ 15) ИЛИ (x < 7)).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37256: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37256\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Опре­де­ли­те наи­мень­шее на­ту­раль­ное число <i>x</i>, для ко­то­ро­го ис­тин­но ло­ги­че­ское вы­ра­же­ние:<p class=\"left_margin\"><center><p><b>НЕ </b>((<i>x</i> &geq; 15) <b>ИЛИ</b> (<i>x</i> < 7)).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (x < 15) И (x ≥ 7).\nЗначит, наименьшее натуральное число, для которого высказывание будет истинным  — 7.\nОтвет: 7.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37256: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37256\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> < 15)<b> И</b> (<i>x</i> &geq; 7).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее на­ту­раль­ное число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 7.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 7.<!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43706,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43706",
+          "condition": {
+            "text": "Напишите наименьшее натуральное число x, для которого ИСТИННО высказывание:\n(x > 2) И ((x < 4) ИЛИ (x > 4)).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43706: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43706\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее на­ту­раль­ное число <i>x</i>, для ко­то­ро­го ИС­ТИН­НО вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(x > 2) <b>И</b> ((x < 4) <b>ИЛИ</b> (x > 4)).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно только тогда, когда истинны оба высказывания. Запишем выражение в виде\n(x > 2) И x ≠ 4.\nЗначит, наименьшее число, для которого высказывание будет истинным   — 3.\nОтвет: 3.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if (x > 2) and ((x < 4) or (x > 4)):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43706: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43706\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но толь­ко тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>x</i> > 2) <b>И</b> <i>x</i>&#8239;&ne;&#8239;4.<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным &#8239;&#8239;— 3.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 3.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if (x > 2) and ((x < 4) or (x > 4)):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43707,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43707",
+          "condition": {
+            "text": "Напишите наименьшее трехзначное число, большее 121, для которого ЛОЖНО высказывание:\nНЕ (Число > 50) ИЛИ (Число четное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43707: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43707\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее трех­знач­ное число, боль­шее 121, для ко­то­ро­го ЛОЖНО вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\"><b>НЕ</b> (Число > 50) <b>ИЛИ</b> (Число чет­ное).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «ИЛИ» ложно только тогда, когда ложны оба высказывания. Запишем выражение в виде\n(Число ≤ 50) ИЛИ (Число четное).\nЗначит, наименьшее число, для которого высказывание будет ложным  — 123.\nОтвет: 123.\nПриведем другое решение на языке Python.\nfor x in range(122, 1000):\n    if not (not (x > 50) or (x % 2 == 0)):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43707: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43707\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «ИЛИ» ложно толь­ко тогда, когда ложны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(Число &leq; 50) <b>ИЛИ</b> (Число чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет лож­ным&#8239;&#8239;— 123.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 123.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(122, 1000):<p>    if not (not (x > 50) or (x % 2 == 0)):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43708,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43708",
+          "condition": {
+            "text": "Напишите наименьшее натуральное число x, для которого ИСТИННО высказывание:\n(x > 1) И (x > 2) И (x ≠ 3).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43708: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43708\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее на­ту­раль­ное число x, для ко­то­ро­го ИС­ТИН­НО вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(x > 1) <b>И</b> (x > 2) <b>И</b> (x ≠ 3).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно только тогда, когда истинны оба высказывания.\nЗначит, наименьшее число, для которого высказывание будет истинным  — 4.\nОтвет: 4.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if (x > 1) and (x > 2) and (x != 3):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43708: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43708\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но толь­ко тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния.<p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 4.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 4.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if (x > 1) and (x > 2) and (x != 3):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43709,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43709",
+          "condition": {
+            "text": "Напишите наименьшее натуральное число x, для которого ЛОЖНО высказывание:\n(НЕ (x ≥ 6) И НЕ (x = 5)) ИЛИ (x ≤ 7).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43709: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43709\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее на­ту­раль­ное число <i>x</i>, для ко­то­ро­го ЛОЖНО вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(<b>НЕ</b> (x ≥ 6) <b>И НЕ</b> (x = 5)) <b>ИЛИ</b> (x ≤ 7).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «ИЛИ» ложно только тогда, когда ложны оба высказывания. Запишем выражение в виде\n((x < 6) И (x ≠ 5)) ИЛИ (x ≤ 7).\nЗначит, наименьшее число, для которого высказывание будет ложным  — 8.\nОтвет: 8.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not((not(x >= 6) and not(x == 5)) or (x <= 7)):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43709: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43709\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «ИЛИ» ложно толь­ко тогда, когда ложны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">((x < 6) <b>И</b> (x &ne; 5)) <b>ИЛИ</b> (x ≤ 7).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет лож­ным&#8239;&#8239;— 8.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 8.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if not((not(x >= 6) and not(x == 5)) or (x <= 7)):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43768,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43768",
+          "condition": {
+            "text": "Напишите наименьшее натуральное число x, для которого ЛОЖНО высказывание:\n(x > 3) ИЛИ НЕ ((x < 4) И (x > 2)).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43768: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43768\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­мень­шее на­ту­раль­ное число <i>x</i>, для ко­то­ро­го ЛОЖНО вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(x > 3) <b>ИЛИ НЕ</b> ((x < 4) И (x > 2)).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «ИЛИ» ложно только тогда, когда ложны оба высказывания. Запишем выражение в виде\n(x > 3) ИЛИ ((x ≥ 4) ИЛИ (x ≤ 2)).\nЗначит, наименьшее число, для которого высказывание будет ложным  — 3.\nОтвет: 3.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not((x > 3) or not((x < 4) and (x>2))):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43768: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43768\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «ИЛИ» ложно толь­ко тогда, когда ложны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(x > 3) <b>ИЛИ</b> ((x &geq; 4) <b>ИЛИ</b> (x ≤ 2)).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­мень­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет лож­ным&#8239;&#8239;— 3.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 3.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if not((x > 3) or not((x < 4) and (x>2))):<p>        print(x)<p>        break<p></div><!--np--><!--np-->\n</body>\n</html>"
+          }
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Поиск неизвестного числа",
+      "amount": 15,
+      "problem_count": 15,
+      "problems": [
+        {
+          "id": 18242,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=18242",
+          "condition": {
+            "text": "Напишите число X, для которого истинно высказывание:\n(X < 8) И НЕ (X < 7).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18242: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18242\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те число <i>X</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> < 8)<b> И НЕ </b>(<i>X</i> < 7).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n(X < 8) И (X ≥ 7).\nЗначит, число, для которого высказывание будет истинным  — 7.\nОтвет: 7.\nПримечание.\nСоставителям задания следовало бы уточнить, что требуется написать целое число.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18242: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18242\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> < 8)<b> И </b>(<i>X</i> &ge; 7).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 7.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 7.<p>&nbsp;</p><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">Со­ста­ви­те­лям за­да­ния сле­до­ва­ло бы уточ­нить, что тре­бу­ет­ся на­пи­сать целое число.<!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 18272,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=18272",
+          "condition": {
+            "text": "Для какого целого числа X ЛОЖНО высказывание:\n(X > 7) ИЛИ НЕ (X > 6).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18272: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18272\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Для ка­ко­го це­ло­го числа <i>X</i> ЛОЖНО вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> > 7)<b> ИЛИ НЕ </b>(<i>X</i> > 6).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «ИЛИ» ложно только тогда, когда ложны оба высказывания. Запишем выражение в виде\n(X > 7) ИЛИ (X ≤ 6).\nЗначит, число, для которого высказывание будет ложным  — 7.\nОтвет: 7.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not((x > 7) or not(x > 6)):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 18272: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=18272\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «ИЛИ» ложно толь­ко тогда, когда ложны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> > 7)<b> ИЛИ </b>(<i>X</i> &le; 6).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, число, для ко­то­ро­го вы­ска­зы­ва­ние будет лож­ным&#8239;&#8239;— 7.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 7.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if not((x > 7) or not(x > 6)):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 35575,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=35575",
+          "condition": {
+            "text": "Напишите количество натуральных чисел, для которых истинно высказывание:\nНЕ (Число > 15) И НЕ (Число четное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 35575: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=35575\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те ко­ли­че­ство на­ту­раль­ных чисел, для ко­то­рых ис­тин­но вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p><b>НЕ</b> (Число > 15) <b>И НЕ</b> (Число чет­ное).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно только тогда, когда истинны оба высказывания. Запишем выражение в виде\n(X <= 15) И  (Число нечетное).\nВыпишем подходящие натуральные числа: 1, 3, 5, 7, 9, 11, 13 и 15. Их количество равно 8.\nОтвет: 8.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 35575: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=35575\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но толь­ко тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(X <= 15) <b>И</b>  (Число не­чет­ное).<p class=\"left_margin\"></center> <p class=\"left_margin\">Вы­пи­шем под­хо­дя­щие на­ту­раль­ные числа: 1, 3, 5, 7, 9, 11, 13 и 15. Их ко­ли­че­ство равно&#8239;8.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 8.<!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 36848,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=36848",
+          "condition": {
+            "text": "Дано четыре числа: 638, 442, 357, 123. Для какого из приведенных чисел истинно высказывание:\nНЕ (Первая цифра четная) И (Сумма цифр четная).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 36848: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=36848\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Дано че­ты­ре числа: 638, 442, 357, 123. Для ка­ко­го из при­ве­ден­ных чисел ис­тин­но вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p><b>НЕ</b> (Пер­вая цифра чет­ная)<b> И</b> (Сумма цифр чет­ная).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно только тогда, когда истинны оба высказывания. Запишем выражение в виде\n(Первая цифра нечетная) И (сумма цифр четная).\nЗаметим, что 638 и 442  — первая цифра четная, числа не подходят; 357  — сумма цифр нечетная, число не подходит. Значит, число, для которого высказывание будет истинным  — 123.\nОтвет: 123.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 36848: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=36848\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но толь­ко тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(Пер­вая цифра не­чет­ная)<b> И </b>(сумма цифр чет­ная).<p class=\"left_margin\"></center><p class=\"left_margin\">За­ме­тим, что 638 и 442&#8239;&#8239;— пер­вая цифра чет­ная, числа не под­хо­дят; 357&#8239;&#8239;— сумма цифр не­чет­ная, число не под­хо­дит. Зна­чит, число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 123.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 123.<!--np--><!--np-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 37189,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=37189",
+          "condition": {
+            "text": "Напишите наибольшее натуральное число x, для которого ИСТИННО высказывание\n(x < 5) ИЛИ НЕ (x > 3).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37189: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37189\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее на­ту­раль­ное число <i>x</i>, для ко­то­ро­го ИС­ТИН­НО вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p class=\"left_margin\">(<i>x</i> < 5) <b>ИЛИ НЕ</b> (<i>x</i> > 3).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «ИЛИ» истинно во всех случаях, кроме случая, когда ложны оба высказывания. Запишем выражение в виде\n (x < 5) ИЛИ (x <= 3).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 4.\nОтвет: 4.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37189: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37189\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «ИЛИ» ис­тин­но во всех слу­ча­ях, кроме слу­чая, когда ложны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> < 5)<b> ИЛИ</b> (<i>x</i> <= 3).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 4.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 4.<!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 37190,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=37190",
+          "condition": {
+            "text": "Определите количество натуральных двузначных чисел x, для которых ЛОЖНО логическое высказывание\nНЕ (x четное) И НЕ (x кратно 13).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37190: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37190\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Опре­де­ли­те ко­ли­че­ство на­ту­раль­ных дву­знач­ных чисел <i>x</i>, для ко­то­рых ЛОЖНО ло­ги­че­ское вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p><b>НЕ</b> (<i>x</i> чет­ное) <b>И НЕ</b> (<i>x</i> крат­но 13).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» ложно во всех случаях, кроме случая, когда истины оба высказывания. Запишем выражение в виде\n(x нечетное) И  (x не кратно 13).\nДвузначные числа лежат в диапазоне от 10 до 99, то есть их количество равно 90. Половина этих чисел нечетная, то есть рассматриваем 45 чисел. Выпишем нечетные числа, кратные 13: 13, 39, 65, 91. Их количество равно 4. Значит, количество натуральных двузначных чисел x, при которых логическое выражение будет истинным равно 45 − 4  =  41.\nСледовательно, количество чисел, для которых высказывание будет ложным равно 90 − 41  =  49.\nОтвет: 49.\nПриведем решение Михаила Глинского на языке Python.\nk=0\nfor x in range(10, 100):\n    if not(x % 2 == 1 and x % 13! = 0):\n        k += 1\nprint(k)",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37190: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37190\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ложно во всех слу­ча­ях, кроме слу­чая, когда ис­ти­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>x</i> не­чет­ное) <b>И </b> (<i>x</i> не крат­но 13).<p class=\"left_margin\"></center><p class=\"left_margin\">Дву­знач­ные числа лежат в диа­па­зо­не от 10 до 99, то есть их ко­ли­че­ство равно 90. По­ло­ви­на этих чисел не­чет­ная, то есть рас­смат­ри­ва­ем 45 чисел. Вы­пи­шем не­чет­ные числа, крат­ные 13: 13, 39, 65, 91. Их ко­ли­че­ство равно 4. Зна­чит, ко­ли­че­ство на­ту­раль­ных дву­знач­ных чисел <i>x</i>, при ко­то­рых ло­ги­че­ское вы­ра­же­ние будет ис­тин­ным равно 45&#8239;−&#8239;4&#8239;&#8239;=&#8239;&#8239;41. <p class=\"left_margin\">Сле­до­ва­тель­но, ко­ли­че­ство чисел, для ко­то­рых вы­ска­зы­ва­ние будет лож­ным равно 90&#8239;−&#8239;41&#8239;&#8239;=&#8239;&#8239;49.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 49.<p>&nbsp;</p><p><b>При­ве­дем ре­ше­ние Ми­ха­и­ла Глин­ско­го на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>k=0<p>for x in range(10, 100):<p>    if not(x % 2 == 1 and x % 13! = 0):<p>        k += 1<p>print(k)<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 37233,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=37233",
+          "condition": {
+            "text": "Определите количество натуральных чисел x, для которых истинно логическое высказывание\nНЕ ((x ≥ 53) ИЛИ (x < 29)).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37233: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37233\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Опре­де­ли­те ко­ли­че­ство на­ту­раль­ных чисел <i>x</i>, для ко­то­рых ис­тин­но ло­ги­че­ское вы­ска­зы­ва­ние <p class=\"left_margin\"><center><p><b>НЕ </b>((<i>x</i> &geq; 53) <b>ИЛИ</b> (<i>x</i> < 29)).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (x < 53) И (x ≥ 29).\nЗначит, количество чисел, для которого высказывание будет истинным  — 24.\nОтвет: 24.\nПриведем решение Михаила Глинского на языке Python.\nk = 0\nfor x in range(1, 100):\n    f = not((x >= 53) or (x < 29))\n    if f == 1:\n        k += 1\nprint(k)",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37233: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37233\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> < 53)<b> И</b> (<i>x</i> &geq; 29).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, ко­ли­че­ство чисел, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 24.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 24.<p>&nbsp;</p><p><b>При­ве­дем ре­ше­ние Ми­ха­и­ла Глин­ско­го на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>k = 0<p>for x in range(1, 100):<p>    f = not((x >= 53) or (x < 29))<p>    if f == 1:<p>        k += 1<p>print(k)<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 37271,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=37271",
+          "condition": {
+            "text": "Определите количество натуральных чисел x, для которого истинно логическое выражение:\nНЕ ((x ≥ 33) ИЛИ (x < 19)) И (x четное).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37271: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37271\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Опре­де­ли­те ко­ли­че­ство на­ту­раль­ных чисел <i>x</i>, для ко­то­ро­го ис­тин­но ло­ги­че­ское вы­ра­же­ние:<p class=\"left_margin\"><center><p><b>НЕ </b>((<i>x</i> &geq; 33) <b>ИЛИ</b> (<i>x</i> < 19)) <b>И</b> (<i>x</i> чет­ное). <p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (x < 33) И (x ≥ 19) И (x четное).\nЗначит, количество натуральных чисел, для которых высказывание будет истинным  — 7.\nОтвет: 7.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37271: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37271\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> < 33)<b> И</b> (<i>x</i> &geq; 19) <b>И</b> (<i>x</i> чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, ко­ли­че­ство на­ту­раль­ных чисел, для ко­то­рых вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 7.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 7.<!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 37465,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=37465",
+          "condition": {
+            "text": "Определите количество натуральных двузначных чисел, для которых истинно логическое выражение:\nНЕ (x четное) И НЕ (x > 67).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37465: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37465\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Опре­де­ли­те ко­ли­че­ство на­ту­раль­ных дву­знач­ных чисел, для ко­то­рых ис­тин­но ло­ги­че­ское вы­ра­же­ние:<p class=\"left_margin\"><center><p><b>НЕ</b> (<i>x</i> чет­ное) <b>И НЕ</b> (<i>x</i> > 67).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЗапишем выражение в виде\n (x нечетное) И (x <= 67).\n Количество двузначных натуральных чисел, не превосходящих число 67, равно 58. Из этих 58 чисел половина является нечетной. Следовательно, количество натуральных чисел, для которых высказывание будет истинным  — 29.\nОтвет: 29.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 37465: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=37465\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p> (<i>x</i> не­чет­ное)<b> И</b> (<i>x</i> <= 67).<p class=\"left_margin\"></center> Ко­ли­че­ство дву­знач­ных на­ту­раль­ных чисел, не пре­вос­хо­дя­щих число 67, равно 58. Из этих 58 чисел по­ло­ви­на яв­ля­ет­ся не­чет­ной. Сле­до­ва­тель­но, ко­ли­че­ство на­ту­раль­ных чисел, для ко­то­рых вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 29.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 29.<!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 42023,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=42023",
+          "condition": {
+            "text": "Определите количество натуральных двузначных чисел x, для которых ложно логическое выражение:\nНЕ (x четное) И НЕ (x кратно 13).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 42023: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=42023\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Опре­де­ли­те ко­ли­че­ство на­ту­раль­ных дву­знач­ных чисел <i>x</i>, для ко­то­рых ложно ло­ги­че­ское вы­ра­же­ние:<p class=\"left_margin\"><center><p><b>НЕ</b> (<i>x</i> чет­ное) <b>И НЕ</b> (<i>x</i> крат­но&#8239;13).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» ложно во всех случаях, кроме случая, когда истины оба высказывания. Запишем выражение в виде\n(x нечетное) И (x не кратно 13).\nДвузначные числа лежат в диапазоне от 10 до 99, то есть их количество равно 90. Половина этих чисел нечетная, то есть рассматриваем 45 чисел. Выпишем нечетные числа, кратные 13: 13, 39, 65, 91. Их количество равно 4. Значит, количество натуральных двузначных чисел x, при которых логическое выражение будет истинным равно 45 − 4  =  41.\nСледовательно, количество чисел, для которых высказывание будет ложным равно 90 − 41  =  49.\nОтвет: 49.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 42023: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=42023\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ложно во всех слу­ча­ях, кроме слу­чая, когда ис­ти­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(x не­чет­ное) <b>И</b> (x не крат­но 13).<p class=\"left_margin\"></center><p class=\"left_margin\">Дву­знач­ные числа лежат в диа­па­зо­не от&#8239;10 до&#8239;99, то есть их ко­ли­че­ство равно&#8239;90. По­ло­ви­на этих чисел не­чет­ная, то есть рас­смат­ри­ва­ем 45&#8239;чисел. Вы­пи­шем не­чет­ные числа, крат­ные 13: 13, 39, 65, 91. Их ко­ли­че­ство равно 4. Зна­чит, ко­ли­че­ство на­ту­раль­ных дву­знач­ных чисел x, при ко­то­рых ло­ги­че­ское вы­ра­же­ние будет ис­тин­ным равно 45&#8239;−&#8239;4&#8239;&#8239;=&#8239;&#8239;41.<p class=\"left_margin\">Сле­до­ва­тель­но, ко­ли­че­ство чисел, для ко­то­рых вы­ска­зы­ва­ние будет лож­ным равно 90&#8239;−&#8239;41&#8239;&#8239;=&#8239;&#8239;49.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 49.<!--np--><!--np-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43441,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43441",
+          "condition": {
+            "text": "Напишите наибольшее трехзначное число х, для которого истинно высказывание:\nНЕ (Первая цифра нечетная) И (х делится на 3).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43441: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43441\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те наи­боль­шее трех­знач­ное число <i>х</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p><b>НЕ</b> (Пер­вая цифра не­чет­ная) <b>И</b> (<i>х</i> де­лит­ся на 3).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n(первая цифра четная) И (число делится на 3).\nЗначит, наибольшее число, для которого высказывание будет истинным  — 897.\nОтвет: 897.\nПримечание.\nЗаметим, что четной должна быть первая цифра числа. Само число может быть как четным, так и нечетным.\nПриведем другое решение на языке Python.\nfor x in range(999, 99, -1):\n    if ((x // 100) % 2 == 0) and (x % 3 == 0):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43441: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43441\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(пер­вая цифра чет­ная)<b> И</b> (число де­лит­ся на 3).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, наи­боль­шее число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 897.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 897.<p>&nbsp;</p><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">За­ме­тим, что чет­ной долж­на быть пер­вая цифра числа. Само число может быть как чет­ным, так и не­чет­ным.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(999, 99, -1): <p>    if ((x // 100) % 2 == 0) and (x % 3 == 0):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43580,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43580",
+          "condition": {
+            "text": "Напишите натуральное число x, для которого ложно высказывание:\n(x < 4) ИЛИ НЕ (x < 5).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43580: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43580\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те на­ту­раль­ное число x, для ко­то­ро­го <b>ложно</b> вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>x</i>&#8239;<&#8239;4) <b>ИЛИ НЕ</b> (<i>x</i>&#8239;<&#8239;5).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «ИЛИ» ложно только тогда, когда ложны оба высказывания. Запишем выражение в виде\n(X < 4) ИЛИ (X ≥ 5).\nЗначит, число, для которого высказывание будет ложным  — 4.\nОтвет: 4.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not((x < 4) or not(x < 5)):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43580: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43580\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «ИЛИ» ложно толь­ко тогда, когда ложны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> < 4)<b> ИЛИ </b>(<i>X</i> &geq; 5).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, число, для ко­то­ро­го вы­ска­зы­ва­ние будет лож­ным&#8239;&#8239;— 4.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 4.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>for x in range(1, 100):<p>    if not((x < 4) or not(x < 5)):<p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43652,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43652",
+          "condition": {
+            "text": "Дано четыре числа: 35, 4598, 54321, 24. Для какого из приведенных чисел истинно высказывание:\n(Число > 100) И НЕ (Число нечетное).\nВ ответ запишите это число.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43652: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43652\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Дано че­ты­ре числа: 35, 4598, 54321, 24. Для ка­ко­го из при­ве­ден­ных чисел ис­тин­но вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(Число > 100) <b>И НЕ</b> (Число не­чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">В ответ за­пи­ши­те это число.\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно только тогда, когда истинны оба высказывания. Запишем выражение в виде\n(Число > 100) И (Число четное).\nЗаметим, что 35 и 24  — меньше 100, числа не подходят; 54321  — число нечетное, значит, не подходит. Тогда число, для которого высказывание будет истинным  — 4598.\nОтвет: 4598.",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43652: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43652\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но толь­ко тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(Число > 100)<b> И </b>(Число чет­ное).<p class=\"left_margin\"></center><p class=\"left_margin\">За­ме­тим, что 35 и 24&#8239;&#8239;— мень­ше 100, числа не под­хо­дят; 54321&#8239;&#8239;— число не­чет­ное, зна­чит, не под­хо­дит. Тогда число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 4598.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 4598.<!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43668,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43668",
+          "condition": {
+            "text": "Напишите число X, для которого истинно высказывание:\nНЕ (X > 5) И (X > 4).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43668: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43668\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">На­пи­ши­те число <i>X</i>, для ко­то­ро­го ис­тин­но вы­ска­зы­ва­ние:<p class=\"left_margin\"><center><p><b>НЕ</b> (<i>X</i> > 5)<b> И </b>(<i>X</i> > 4).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно тогда, когда истинны оба высказывания. Запишем выражение в виде\n(X ≤ 5) И (X > 4).\nЗначит, число, для которого высказывание будет истинным  — 5.\nОтвет: 5.\nПримечание.\nСоставителям задания следовало бы уточнить, что требуется написать целое число.\nПриведем другое решение на языке Python.\nfor x in range(1, 100):\n    if not(x > 5) and (x > 4):\n        print(x)\n        break",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43668: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43668\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>X</i> &le; 5)<b> И </b>(<i>X</i> > 4).<p class=\"left_margin\"></center><p class=\"left_margin\">Зна­чит, число, для ко­то­ро­го вы­ска­зы­ва­ние будет ис­тин­ным&#8239;&#8239;— 5.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 5.<p>&nbsp;</p><p><b>При­ме­ча­ние.</b><p class=\"left_margin\">Со­ста­ви­те­лям за­да­ния сле­до­ва­ло бы уточ­нить, что тре­бу­ет­ся на­пи­сать целое число.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"><p>for x in range(1, 100):<p>    if not(x > 5) and (x > 4): <p>        print(x)<p>        break<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        },
+        {
+          "id": 43710,
+          "url": "https://inf-oge.sdamgia.ru/problem?id=43710",
+          "condition": {
+            "text": "Определите количество натуральных трехзначных чисел x, для которых истинно логическое выражение:\n(x оканчивается на 7) И НЕ (x > 119).",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43710: условие</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43710\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\">Опре­де­ли­те ко­ли­че­ство на­ту­раль­ных трех­знач­ных чисел <i>x</i>, для ко­то­рых ис­тин­но ло­ги­че­ское вы­ра­же­ние:<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>x</i> окан­чи­ва­ет­ся на 7) <b>И НЕ</b> (<i>x</i> > 119).<p class=\"left_margin\"></center>\n</body>\n</html>"
+          },
+          "solution": {
+            "text": "Решение.\nЛогическое «И» истинно только тогда, когда истинны оба высказывания. Запишем выражение в виде\n(x оканчивается на 7) И (x <= 119).\nВыпишем подходящие натуральные трехзначные числа: 107 и 117. Их количество равно 2.\nОтвет: 2.\nПриведем другое решение на языке Python.\nk = 0\nfor x in range(100, 1000):\n    if (x % 10 == 7) and not (x > 119):\n        k += 1\nprint(k)",
+            "html": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<title>Задача 43710: решение</title>\n<base href=\"https://inf-oge.sdamgia.ru/problem?id=43710\">\n<style>.source_code p { white-space: pre-wrap; margin: 0; } table { border-collapse: collapse; } td, th { border: 1px solid #aaa; padding: 0.25em; }</style>\n</head>\n<body>\n<p class=\"left_margin\"></p><b>Ре­ше­ние<!--rule_info-->. </b><p class=\"left_margin\">Ло­ги­че­ское «И» ис­тин­но толь­ко тогда, когда ис­тин­ны оба вы­ска­зы­ва­ния. За­пи­шем вы­ра­же­ние в виде<p class=\"left_margin\"><center><p class=\"left_margin\">(<i>x</i> окан­чи­ва­ет­ся на 7) <b>И</b> (<i>x</i> <= 119).<p class=\"left_margin\"></center><p class=\"left_margin\">Вы­пи­шем под­хо­дя­щие на­ту­раль­ные трех­знач­ные числа: 107 и 117. Их ко­ли­че­ство равно&#8239;2.<p>&nbsp;</p><p><span style=\"letter-spacing: 2px;\">Ответ:</span> 2.<p>&nbsp;</p><p><b>При­ве­дем дру­гое ре­ше­ние на языке Python.</b><p class=\"left_margin\"><div class=\"source_code lang_python\"> <p>k = 0<p>for x in range(100, 1000):<p>    if (x % 10 == 7) and not (x > 119):<p>        k += 1<p>print(k)<p></div><!--rule_body-->\n</body>\n</html>"
+          }
+        }
+      ]
+    }
+  ]
+}
